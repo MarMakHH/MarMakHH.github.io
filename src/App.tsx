@@ -94,9 +94,9 @@ export default function App() {
             </a>
             <a
               className="hover:text-emerald-400"
-              href="https://marmakhh.github.io/"
+              href="https://github.com/marmakhh"
             >
-              marmakhh.github.io
+              GitHub
             </a>
             <a
               className="hover:text-emerald-400"
